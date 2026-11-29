@@ -1,0 +1,9 @@
+name: lint
+on:
+  push:
+    branches: [main]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "lint only, cannot be started by hand"
