@@ -1,2 +1,2 @@
 service: demo
-image: registry.example.invalid/demo:1.0.0
+image: registry.example.invalid/demo:1.0.1
